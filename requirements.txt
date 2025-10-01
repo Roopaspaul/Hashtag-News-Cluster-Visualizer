@@ -1,0 +1,8 @@
+scikit-learn
+matplotlib
+networkx
+requests
+streamlit           # For the web interface
+openai              # For the GenAI integration
+spacy               # For text processing and NER
+python-louvain 
